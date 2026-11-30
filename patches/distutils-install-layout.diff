@@ -200,7 +200,7 @@ index f8c6f37..d950ad4 100644
          else:
              # other platforms
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 16a06e0..190ccfe 100644
+index 8577c9f..fb1b612 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
 @@ -168,7 +168,7 @@ WHEEL_PKG_DIR=	@WHEEL_PKG_DIR@
@@ -229,10 +229,10 @@ index 93a09e4..f4d6677 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index 87e2919..e483c9b 100755
+index 910d679..f74fe27 100755
 --- a/configure
 +++ b/configure
-@@ -27075,11 +27075,11 @@ fi
+@@ -27092,11 +27092,11 @@ fi
  
  
  
@@ -246,7 +246,7 @@ index 87e2919..e483c9b 100755
  
  PLATLIBDIR="lib"
  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for --with-platlibdir" >&5
-@@ -27098,7 +27098,7 @@ then
+@@ -27115,7 +27115,7 @@ then
    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: yes" >&5
  printf "%s\n" "yes" >&6; }
    PLATLIBDIR="$withval"
@@ -255,7 +255,7 @@ index 87e2919..e483c9b 100755
  else
    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
  printf "%s\n" "no" >&6; }
-@@ -27113,9 +27113,9 @@ fi
+@@ -27130,9 +27130,9 @@ fi
  
  
  if test x$PLATFORM_TRIPLET = x; then
@@ -268,10 +268,10 @@ index 87e2919..e483c9b 100755
  
  
 diff --git a/configure.ac b/configure.ac
-index bbe654a..51a4ac6 100644
+index 278873f..0b79e75 100644
 --- a/configure.ac
 +++ b/configure.ac
-@@ -6492,11 +6492,11 @@ fi
+@@ -6503,11 +6503,11 @@ fi
  
  
  AC_SUBST([BINLIBDEST])
@@ -285,7 +285,7 @@ index bbe654a..51a4ac6 100644
  AC_SUBST([PLATLIBDIR])
  PLATLIBDIR="lib"
  AC_MSG_CHECKING([for --with-platlibdir])
-@@ -6515,7 +6515,7 @@ if test -n "$withval" -a "$withval" != yes -a "$withval" != no
+@@ -6526,7 +6526,7 @@ if test -n "$withval" -a "$withval" != yes -a "$withval" != no
  then
    AC_MSG_RESULT([yes])
    PLATLIBDIR="$withval"
@@ -294,7 +294,7 @@ index bbe654a..51a4ac6 100644
  else
    AC_MSG_RESULT([no])
  fi],
-@@ -6525,9 +6525,9 @@ fi],
+@@ -6536,9 +6536,9 @@ fi],
  dnl define LIBPL after ABIFLAGS and LDVERSION is defined.
  AC_SUBST([PY_ENABLE_SHARED])
  if test x$PLATFORM_TRIPLET = x; then

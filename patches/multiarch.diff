@@ -25,10 +25,10 @@ index d352ce2..e49dbc9 100644
      srcdir = _CONFIG_VARS.get('srcdir', _PROJECT_BASE)
      if os.name == 'posix':
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 190ccfe..20a8d5a 100644
+index fb1b612..3b9bf2a 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
-@@ -1970,6 +1970,7 @@ Python/interpconfig.o: $(srcdir)/Python/interpconfig.c $(srcdir)/Python/config_c
+@@ -1971,6 +1971,7 @@ Python/interpconfig.o: $(srcdir)/Python/interpconfig.c $(srcdir)/Python/config_c
  
  Python/dynload_shlib.o: $(srcdir)/Python/dynload_shlib.c Makefile
  	$(CC) -c $(PY_CORE_CFLAGS) \

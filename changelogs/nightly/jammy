@@ -1,3 +1,9 @@
+python3.14 (3.14.10-301-g932c91ff3f-1+jammy1) jammy; urgency=medium
+
+  * Update to v3.14.10-301-g932c91ff3f.
+
+ -- Anthony Sottile <asottile@umich.edu>  Mon, 30 Nov 2026 20:01:42 +0000
+
 python3.14 (3.14.10-249-gaaab649f97-1+jammy1) jammy; urgency=medium
 
   * Update to v3.14.10-249-gaaab649f97.
