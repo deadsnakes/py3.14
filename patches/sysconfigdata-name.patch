@@ -28,10 +28,10 @@ index e49dbc9..87f8b79 100644
  
  
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 87332c2..3fecac6 100644
+index c73c60d..c14f396 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
-@@ -2822,8 +2822,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
+@@ -2824,8 +2824,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
  			esac; \
  		done; \
  	done
@@ -41,11 +41,11 @@ index 87332c2..3fecac6 100644
 +	$(INSTALL_DATA) `cat pybuilddir.txt`/_sysconfig_vars_$(ABIFLAGS)_$(MULTIARCH).json $(DESTDIR)$(LIBDEST); \
 +	$(LN) -s _sysconfigdata_$(ABIFLAGS)_$(MULTIARCH).py $(DESTDIR)$(LIBDEST)/_sysconfigdata_$(ABIFLAGS)_$(MACHDEP)_$(MULTIARCH).py; \
 +	$(LN) -s _sysconfig_vars_$(ABIFLAGS)_$(MULTIARCH).json $(DESTDIR)$(LIBDEST)/_sysconfig_vars_$(ABIFLAGS)_$(MACHDEP)_$(MULTIARCH).json; \
- 	$(INSTALL_DATA) `cat pybuilddir.txt`/build-details.json $(DESTDIR)$(LIBDEST); \
+ 	$(INSTALL_DATA) `cat pybuilddir.txt`/$(BUILD_DETAILS) $(DESTDIR)$(LIBDEST); \
  	$(INSTALL_DATA) $(srcdir)/LICENSE $(DESTDIR)$(LIBDEST)/LICENSE.txt
  	@ # If app store compliance has been configured, apply the patch to the
 diff --git a/configure.ac b/configure.ac
-index 86bdec9..f64edf1 100644
+index 619f56e..29bdb8c 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -170,7 +170,7 @@ AC_ARG_WITH([build-python],

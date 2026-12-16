@@ -200,7 +200,7 @@ index f8c6f37..d950ad4 100644
          else:
              # other platforms
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 8577c9f..fb1b612 100644
+index f1ce91e..4f683be 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
 @@ -168,7 +168,7 @@ WHEEL_PKG_DIR=	@WHEEL_PKG_DIR@
@@ -229,10 +229,10 @@ index 93a09e4..f4d6677 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index 910d679..f74fe27 100755
+index 11aac6d..70c8841 100755
 --- a/configure
 +++ b/configure
-@@ -27092,11 +27092,11 @@ fi
+@@ -27098,11 +27098,11 @@ fi
  
  
  
@@ -246,7 +246,7 @@ index 910d679..f74fe27 100755
  
  PLATLIBDIR="lib"
  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for --with-platlibdir" >&5
-@@ -27115,7 +27115,7 @@ then
+@@ -27121,7 +27121,7 @@ then
    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: yes" >&5
  printf "%s\n" "yes" >&6; }
    PLATLIBDIR="$withval"
@@ -255,7 +255,7 @@ index 910d679..f74fe27 100755
  else
    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
  printf "%s\n" "no" >&6; }
-@@ -27130,9 +27130,9 @@ fi
+@@ -27136,9 +27136,9 @@ fi
  
  
  if test x$PLATFORM_TRIPLET = x; then
@@ -268,7 +268,7 @@ index 910d679..f74fe27 100755
  
  
 diff --git a/configure.ac b/configure.ac
-index 278873f..0b79e75 100644
+index a24fd5f..6a210d8 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -6503,11 +6503,11 @@ fi
