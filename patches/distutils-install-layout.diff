@@ -229,7 +229,7 @@ index 93a09e4..f4d6677 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index 11aac6d..70c8841 100755
+index 7bd6be5..ba29485 100755
 --- a/configure
 +++ b/configure
 @@ -27098,11 +27098,11 @@ fi
@@ -268,7 +268,7 @@ index 11aac6d..70c8841 100755
  
  
 diff --git a/configure.ac b/configure.ac
-index a24fd5f..6a210d8 100644
+index 7da4674..09bc964 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -6503,11 +6503,11 @@ fi
