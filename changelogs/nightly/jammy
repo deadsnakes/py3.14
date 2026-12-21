@@ -1,3 +1,9 @@
+python3.14 (3.14.11-137-g73176c0ea4-1+jammy1) jammy; urgency=medium
+
+  * Update to v3.14.11-137-g73176c0ea4.
+
+ -- Anthony Sottile (deadsnakes) <asottile+deadsnakes@umich.edu>  Mon, 21 Dec 2026 18:14:51 +0000
+
 python3.14 (3.14.11-118-ge5cf105dfe-1+jammy1) jammy; urgency=medium
 
   * Update to v3.14.11-118-ge5cf105dfe.
