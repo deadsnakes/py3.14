@@ -9,7 +9,7 @@ Subject: link-opt
  1 file changed, 3 insertions(+), 3 deletions(-)
 
 diff --git a/configure.ac b/configure.ac
-index ae253af..c08b09a 100644
+index 5b44369..bae99ab 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -3582,8 +3582,8 @@ then
