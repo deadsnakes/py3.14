@@ -229,10 +229,10 @@ index 93a09e4..f4d6677 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index 10c94f8..9b29e68 100755
+index be552a6..4aaae8d 100755
 --- a/configure
 +++ b/configure
-@@ -27148,11 +27148,11 @@ fi
+@@ -27162,11 +27162,11 @@ fi
  
  
  
@@ -246,7 +246,7 @@ index 10c94f8..9b29e68 100755
  
  PLATLIBDIR="lib"
  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for --with-platlibdir" >&5
-@@ -27171,7 +27171,7 @@ then
+@@ -27185,7 +27185,7 @@ then
    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: yes" >&5
  printf "%s\n" "yes" >&6; }
    PLATLIBDIR="$withval"
@@ -255,7 +255,7 @@ index 10c94f8..9b29e68 100755
  else
    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
  printf "%s\n" "no" >&6; }
-@@ -27186,9 +27186,9 @@ fi
+@@ -27200,9 +27200,9 @@ fi
  
  
  if test x$PLATFORM_TRIPLET = x; then
@@ -268,10 +268,10 @@ index 10c94f8..9b29e68 100755
  
  
 diff --git a/configure.ac b/configure.ac
-index 360d9f0..5b44369 100644
+index 68240c6..576c308 100644
 --- a/configure.ac
 +++ b/configure.ac
-@@ -6506,11 +6506,11 @@ fi
+@@ -6513,11 +6513,11 @@ fi
  
  
  AC_SUBST([BINLIBDEST])
@@ -285,7 +285,7 @@ index 360d9f0..5b44369 100644
  AC_SUBST([PLATLIBDIR])
  PLATLIBDIR="lib"
  AC_MSG_CHECKING([for --with-platlibdir])
-@@ -6529,7 +6529,7 @@ if test -n "$withval" -a "$withval" != yes -a "$withval" != no
+@@ -6536,7 +6536,7 @@ if test -n "$withval" -a "$withval" != yes -a "$withval" != no
  then
    AC_MSG_RESULT([yes])
    PLATLIBDIR="$withval"
@@ -294,7 +294,7 @@ index 360d9f0..5b44369 100644
  else
    AC_MSG_RESULT([no])
  fi],
-@@ -6539,9 +6539,9 @@ fi],
+@@ -6546,9 +6546,9 @@ fi],
  dnl define LIBPL after ABIFLAGS and LDVERSION is defined.
  AC_SUBST([PY_ENABLE_SHARED])
  if test x$PLATFORM_TRIPLET = x; then
