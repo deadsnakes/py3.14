@@ -28,10 +28,10 @@ index e49dbc9..87f8b79 100644
  
  
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index c73c60d..c14f396 100644
+index 2c3adf5..92cc999 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
-@@ -2824,8 +2824,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
+@@ -2825,8 +2825,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
  			esac; \
  		done; \
  	done
