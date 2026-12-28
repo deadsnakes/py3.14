@@ -7,7 +7,7 @@ Subject: test-no-random-order
  1 file changed, 1 deletion(-)
 
 diff --git a/Lib/test/libregrtest/cmdline.py b/Lib/test/libregrtest/cmdline.py
-index 36c7fcd..e498e13 100644
+index 4e20bfa..2575e42 100644
 --- a/Lib/test/libregrtest/cmdline.py
 +++ b/Lib/test/libregrtest/cmdline.py
 @@ -487,7 +487,6 @@ def _parse_args(args, **kwargs):
@@ -16,5 +16,5 @@ index 36c7fcd..e498e13 100644
              ns.use_mp = 0
 -        ns.randomize = True
          ns.fail_env_changed = True
-         if ns.python is None:
-             ns.rerun = True
+         ns.rerun = True
+         ns.print_slow = True
